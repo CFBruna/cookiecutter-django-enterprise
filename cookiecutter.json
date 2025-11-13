@@ -1,0 +1,19 @@
+{
+    "project_name": "PetCare System",
+    "repo_name": "{{ cookiecutter.project_name.lower().replace(' ', '-') }}",
+    "package_name": "{{ cookiecutter.project_name.lower().replace(' ', '_').replace('-', '_') }}",
+    "description": "A short description of the project.",
+    "version": "0.1.0",
+    "author_name": "Bruna Menezes",
+    "author_email": "brunaads.ti@gmail.com",
+    "github_username": "CFBruna",
+    "project_url": "https://github.com/{{ cookiecutter.github_username }}/{{ cookiecutter.repo_name }}",
+    "copyright_year": "{% now 'utc', '%Y' %}",
+    "python_version": "3.12",
+    "django_version": "5.2",
+    "docker_web_port": "8000",
+    "docker_redis_port": "6379",
+    "use_celery": ["yes", "no"],
+    "use_sentry": ["yes", "no"],
+    "license": ["Proprietary", "MIT", "Apache-2.0"]
+}
