@@ -1,0 +1,28 @@
+django=={{ cookiecutter.django_version }}
+psycopg2-binary
+python-decouple
+dj-database-url
+Pillow
+djangorestframework
+dj-rest-auth
+djangorestframework-simplejwt
+django-allauth
+requests
+redis
+django-redis
+{% if cookiecutter.use_celery == 'yes' %}
+celery
+django-celery-beat
+{% endif %}
+drf-spectacular
+django-filter
+django-cors-headers
+django-storages
+whitenoise[brotli]
+structlog
+gunicorn
+{% if cookiecutter.use_sentry == 'yes' %}
+sentry-sdk[django]
+{% endif %}
+psutil
+python-json-logger
